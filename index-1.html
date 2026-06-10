@@ -1,0 +1,1375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Queens Hair Paradise Salon | Braamfontein, Johannesburg</title>
+<meta name="description" content="Queens Hair Paradise Salon – 10+ years of premium hair services in Braamfontein, JHB. Braiding, weaves, cuts, treatments. Open 7 days 7AM–10PM. Call 010 065 0138."/>
+<meta name="keywords" content="hair salon Johannesburg, braiding Braamfontein, weaves JHB, Queens Hair Paradise, best hair salon Johannesburg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+
+<style>
+/* ===================== RESET ===================== */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Jost',sans-serif;background:#fff;color:#0a0a0a;line-height:1.65;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+address{font-style:normal}
+ul{list-style:none}
+
+/* ===================== VARIABLES ===================== */
+:root{
+  --black:#0a0a0a;
+  --black2:#141414;
+  --black3:#1c1c1c;
+  --black4:#252525;
+  --gold:#c9a84c;
+  --gold2:#e8c97a;
+  --gold3:#a07a28;
+  --white:#ffffff;
+  --cream:#faf7f2;
+  --pink:#fdf0f5;
+  --pink2:#f5d6e8;
+  --grey:#777;
+  --grey2:#bbb;
+  --green:#1a7a3a;
+  --green-bg:#d4f5e0;
+  --wa:#25D366;
+  --r:6px;
+  --r2:14px;
+  --ease:cubic-bezier(.4,0,.2,1);
+  --max:1200px;
+}
+
+/* ===================== UTILITIES ===================== */
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+.section{padding:5rem 0}
+.gold{color:var(--gold)}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-family:'Jost',sans-serif;font-size:.8rem;font-weight:600;
+  letter-spacing:.1em;text-transform:uppercase;
+  padding:.9rem 1.8rem;border-radius:var(--r);cursor:pointer;
+  border:2px solid transparent;white-space:nowrap;
+  transition:all .25s var(--ease);
+}
+.btn-gold{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.btn-gold:hover{background:var(--gold2);border-color:var(--gold2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.4)}
+.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px)}
+.btn-outline-dark{background:transparent;color:var(--black);border-color:rgba(0,0,0,.3)}
+.btn-outline-dark:hover{border-color:var(--gold);color:var(--gold3);transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;border-color:var(--wa)}
+.btn-wa:hover{background:#1fbe5a;transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,.35)}
+.eyebrow{
+  font-size:.7rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:.75rem;display:block;
+}
+.section-title{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(2rem,5vw,3rem);font-weight:600;line-height:1.1;
+  color:var(--black);margin-bottom:1rem;
+}
+.section-title em{font-style:italic;font-weight:300;color:var(--gold)}
+.section-title.light{color:#fff}
+.section-lead{font-size:.97rem;color:var(--grey);max-width:580px;line-height:1.75}
+.center{text-align:center}
+.center .section-lead{margin:0 auto}
+.section-head{margin-bottom:3.5rem}
+.stars{color:var(--gold);letter-spacing:2px;font-size:1rem}
+
+/* ===================== KEYFRAMES ===================== */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(201,168,76,.4)}50%{box-shadow:0 0 0 12px rgba(201,168,76,0)}}
+@keyframes floatBadge{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes shimmer{0%{background-position:-400px 0}100%{background-position:400px 0}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:scale(1)}}
+@keyframes lineDrop{0%{transform:scaleY(0);transform-origin:top;opacity:1}50%{transform:scaleY(1);transform-origin:top}50.01%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom;opacity:0}}
+
+/* Scroll reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}
+.reveal.d3{transition-delay:.3s}.reveal.d4{transition-delay:.4s}
+.reveal.d5{transition-delay:.5s}
+
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+
+/* ===================== HEADER / NAV ===================== */
+.site-header{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  padding:1rem 0;
+  transition:background .35s var(--ease),padding .3s var(--ease),box-shadow .35s var(--ease);
+}
+.site-header.scrolled{
+  background:rgba(10,10,10,.96);
+  padding:.65rem 0;
+  box-shadow:0 2px 30px rgba(0,0,0,.5);
+  backdrop-filter:blur(12px);
+}
+.nav-wrap{
+  display:flex;align-items:center;justify-content:space-between;
+  max-width:var(--max);margin:0 auto;padding:0 1.25rem;gap:1rem;
+}
+.nav-brand{display:flex;align-items:center;gap:.5rem;flex-shrink:0}
+.nav-crown{font-size:1.5rem;color:var(--gold);line-height:1}
+.nav-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;font-weight:700;color:#fff;letter-spacing:.03em;line-height:1.1
+}
+.nav-name span{display:block;font-size:.62rem;font-weight:400;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.45);font-family:'Jost',sans-serif}
+
+/* Hamburger */
+.ham{
+  display:flex;flex-direction:column;justify-content:space-between;
+  width:26px;height:18px;background:none;border:none;cursor:pointer;
+  padding:0;flex-shrink:0;z-index:1002;
+}
+.ham span{display:block;width:100%;height:2px;background:#fff;border-radius:2px;transition:transform .3s var(--ease),opacity .3s}
+.ham.open span:nth-child(1){transform:translateY(8px) rotate(45deg)}
+.ham.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.ham.open span:nth-child(3){transform:translateY(-8px) rotate(-45deg)}
+
+/* Nav drawer */
+.nav-drawer{
+  position:fixed;top:0;right:0;width:min(300px,82vw);height:100vh;
+  background:var(--black2);
+  display:flex;flex-direction:column;padding:5.5rem 2rem 2rem;gap:.3rem;
+  transform:translateX(100%);transition:transform .35s var(--ease);
+  border-left:1px solid rgba(201,168,76,.15);z-index:1001;
+}
+.nav-drawer.open{transform:translateX(0)}
+.nav-overlay{
+  display:none;position:fixed;inset:0;background:rgba(0,0,0,.65);z-index:1000
+}
+.nav-overlay.show{display:block}
+.nav-link{
+  font-size:.82rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+  color:rgba(255,255,255,.75);padding:.65rem .5rem;
+  border-bottom:1px solid rgba(255,255,255,.06);
+  transition:color .2s,padding-left .2s;
+}
+.nav-link:hover{color:var(--gold);padding-left:.75rem}
+.nav-cta-btn{
+  margin-top:1rem;padding:.75rem 1.4rem;background:var(--gold);color:var(--black);
+  font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  border-radius:var(--r);text-align:center;display:block;
+  transition:background .2s;
+}
+.nav-cta-btn:hover{background:var(--gold2)}
+
+/* ===================== HERO ===================== */
+.hero{
+  position:relative;min-height:100svh;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--black);overflow:hidden;
+  padding:7rem 1.25rem 5rem;
+}
+
+/* Layered hero background */
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 80% 70% at 50% 30%, rgba(201,168,76,.1) 0%, transparent 65%),
+    radial-gradient(ellipse 50% 50% at 80% 80%, rgba(180,80,120,.06) 0%, transparent 60%);
+  pointer-events:none;
+}
+.hero-lines{
+  position:absolute;inset:0;pointer-events:none;overflow:hidden;
+}
+.hero-lines::before{
+  content:'';position:absolute;inset:0;
+  background-image:
+    repeating-linear-gradient(-45deg,transparent,transparent 60px,rgba(201,168,76,.025) 60px,rgba(201,168,76,.025) 61px);
+}
+/* Big decorative crown watermark */
+.hero-lines::after{
+  content:'♛';
+  position:absolute;right:-5%;bottom:-10%;
+  font-size:clamp(18rem,35vw,42rem);
+  color:rgba(201,168,76,.04);
+  line-height:1;pointer-events:none;
+  font-family:'Cormorant Garamond',serif;
+}
+
+.hero-inner{position:relative;z-index:2;text-align:center;max-width:760px}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.6rem;
+  background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.3);
+  color:var(--gold);padding:.4rem 1.1rem;border-radius:30px;
+  font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  margin-bottom:2rem;
+  animation:fadeIn .8s .2s var(--ease) both;
+}
+.hero-tag::before{content:'●';font-size:.5rem;color:#4ade80;animation:pulse 2s infinite}
+
+.hero-h1{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(3.2rem,11vw,7rem);
+  font-weight:600;line-height:1.02;color:#fff;
+  margin-bottom:1.4rem;
+  animation:fadeUp .9s .4s var(--ease) both;
+}
+.hero-h1 em{
+  display:block;font-style:italic;font-weight:300;
+  color:var(--gold2);
+  background:linear-gradient(90deg,var(--gold2),#f5d5a0,var(--gold2));
+  background-size:200%;
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  animation:shimmer 4s 1.5s linear infinite;
+}
+
+.hero-sub{
+  font-size:clamp(.95rem,2.5vw,1.15rem);font-weight:300;
+  color:rgba(255,255,255,.65);max-width:520px;margin:0 auto 2.5rem;line-height:1.8;
+  animation:fadeUp .9s .6s var(--ease) both;
+}
+
+.hero-btns{
+  display:flex;flex-direction:column;gap:.9rem;align-items:center;margin-bottom:3.5rem;
+  animation:fadeUp .9s .8s var(--ease) both;
+}
+
+/* Hero stats bar */
+.hero-stats{
+  display:flex;align-items:center;justify-content:center;
+  flex-wrap:wrap;gap:1.25rem 2rem;
+  animation:fadeUp .9s 1s var(--ease) both;
+}
+.stat-box{text-align:center}
+.stat-num{
+  display:block;font-family:'Cormorant Garamond',serif;
+  font-size:2rem;font-weight:700;color:var(--gold);line-height:1;
+}
+.stat-lbl{
+  display:block;font-size:.65rem;font-weight:600;letter-spacing:.12em;
+  text-transform:uppercase;color:rgba(255,255,255,.4);margin-top:.2rem;
+}
+.stat-div{width:1px;height:44px;background:rgba(201,168,76,.25)}
+
+/* Scroll indicator */
+.hero-scroll{
+  position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;align-items:center;gap:.4rem;
+  animation:fadeIn 1s 1.5s var(--ease) both;
+}
+.hero-scroll span{font-size:.6rem;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.3)}
+.hero-scroll-line{width:1px;height:36px;background:linear-gradient(to bottom,rgba(201,168,76,.6),transparent);animation:lineDrop 2s 2s infinite}
+
+/* ===================== TRUST BAR ===================== */
+.trust{
+  background:linear-gradient(90deg,var(--gold3),var(--gold),var(--gold3));
+  padding:.95rem 1.25rem;
+  position:relative;overflow:hidden;
+}
+.trust::before{
+  content:'';position:absolute;inset:0;
+  background:repeating-linear-gradient(90deg,transparent,transparent 120px,rgba(255,255,255,.07) 120px,rgba(255,255,255,.07) 121px);
+}
+.trust-inner{
+  display:flex;flex-wrap:wrap;justify-content:center;
+  gap:.8rem 2rem;max-width:var(--max);margin:0 auto;position:relative;
+}
+.trust-item{
+  display:flex;align-items:center;gap:.45rem;
+  font-size:.73rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--black);white-space:nowrap;
+}
+.trust-dot{font-size:.5rem;opacity:.6}
+
+/* ===================== ABOUT ===================== */
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1fr;gap:3rem;align-items:center}
+.about-visual-wrap{position:relative;max-width:480px;margin:0 auto}
+
+/* Decorative frame */
+.about-frame{
+  position:relative;
+  background:linear-gradient(145deg,var(--black2) 0%,#1a1200 50%,#2a1a0a 100%);
+  border-radius:var(--r2);
+  aspect-ratio:4/3;
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1rem;
+  border:1px solid rgba(201,168,76,.2);
+  overflow:hidden;
+}
+.about-frame::before{
+  content:'';position:absolute;inset:0;
+  background:
+    radial-gradient(ellipse 60% 60% at 50% 50%,rgba(201,168,76,.08) 0%,transparent 70%);
+}
+.about-frame-crown{font-size:6rem;color:rgba(201,168,76,.2);line-height:1;position:relative}
+.about-frame-label{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.3rem;color:rgba(255,255,255,.2);text-align:center;padding:0 2rem;
+  position:relative;
+}
+/* Gold corner accents */
+.about-frame::after{
+  content:'';position:absolute;
+  top:12px;left:12px;right:12px;bottom:12px;
+  border:1px solid rgba(201,168,76,.1);
+  border-radius:calc(var(--r2) - 4px);pointer-events:none;
+}
+
+/* Floating badge */
+.about-badge{
+  position:absolute;bottom:-1.25rem;right:-0.75rem;
+  background:linear-gradient(135deg,var(--gold3),var(--gold));
+  color:var(--black);padding:1rem 1.25rem;
+  border-radius:var(--r);text-align:center;
+  box-shadow:0 6px 24px rgba(201,168,76,.45);
+  animation:floatBadge 3s ease-in-out infinite;
+}
+.badge-big{display:block;font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;line-height:1}
+.badge-small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;margin-top:.2rem}
+
+/* Decorative line accent */
+.about-accent{
+  position:absolute;top:-1rem;left:-1rem;width:3.5rem;height:3.5rem;
+  border-top:3px solid var(--gold);border-left:3px solid var(--gold);
+  border-radius:4px 0 0 0;
+}
+.about-accent2{
+  position:absolute;bottom:-1rem;right:-1rem;width:3.5rem;height:3.5rem;
+  border-bottom:3px solid var(--gold);border-right:3px solid var(--gold);
+  border-radius:0 0 4px 0;
+}
+
+.about-body{font-size:.96rem;color:#444;line-height:1.8;margin-bottom:1.1rem}
+.about-highlights{
+  display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1.75rem 0;
+}
+.highlight-chip{
+  background:#fff;border:1px solid rgba(201,168,76,.25);
+  border-radius:var(--r);padding:.8rem;
+  display:flex;flex-direction:column;gap:.2rem;
+  box-shadow:0 2px 8px rgba(0,0,0,.04);
+}
+.chip-icon{font-size:1.2rem}
+.chip-val{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--black);line-height:1}
+.chip-lbl{font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--grey)}
+
+.about-cta-row{display:flex;flex-direction:column;gap:1rem;align-items:flex-start}
+.rating-mini{display:flex;flex-direction:column;gap:.3rem}
+.rating-mini-stars{color:var(--gold);font-size:1rem;letter-spacing:1px}
+.rating-mini-text{font-size:.75rem;color:var(--grey)}
+
+/* ===================== SERVICES ===================== */
+.services{
+  background:var(--black);
+  position:relative;overflow:hidden;
+}
+.services::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:
+    radial-gradient(ellipse 70% 50% at 50% 0%,rgba(201,168,76,.06) 0%,transparent 60%),
+    radial-gradient(ellipse 50% 40% at 80% 100%,rgba(180,80,120,.04) 0%,transparent 60%);
+}
+.services .eyebrow{color:var(--gold)}
+.services .section-lead{color:rgba(255,255,255,.45)}
+
+.services-grid{
+  display:grid;grid-template-columns:1fr;gap:1.25rem;position:relative;
+}
+.svc-card{
+  background:var(--black3);
+  border:1px solid rgba(201,168,76,.1);
+  border-radius:var(--r2);
+  padding:2rem 1.75rem;
+  display:flex;flex-direction:column;
+  position:relative;overflow:hidden;
+  transition:border-color .3s var(--ease),transform .3s var(--ease),box-shadow .3s var(--ease);
+}
+/* Top gold accent line */
+.svc-card::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--gold),transparent);
+  opacity:0;transition:opacity .3s var(--ease);
+}
+.svc-card:hover::before{opacity:1}
+.svc-card:hover{
+  border-color:rgba(201,168,76,.4);
+  transform:translateY(-5px);
+  box-shadow:0 16px 48px rgba(0,0,0,.4),0 4px 16px rgba(201,168,76,.1);
+}
+.svc-num{
+  font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;
+  color:rgba(201,168,76,.08);line-height:1;position:absolute;top:.75rem;right:1.25rem;
+  transition:color .3s;
+}
+.svc-card:hover .svc-num{color:rgba(201,168,76,.15)}
+.svc-icon-ring{
+  width:54px;height:54px;border-radius:50%;
+  background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);
+  display:flex;align-items:center;justify-content:center;
+  margin-bottom:1.25rem;flex-shrink:0;
+  transition:background .3s,border-color .3s;
+}
+.svc-card:hover .svc-icon-ring{background:rgba(201,168,76,.15);border-color:var(--gold)}
+.svc-icon{width:26px;height:26px;color:var(--gold)}
+.svc-name{
+  font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;
+  color:#fff;margin-bottom:.6rem;line-height:1.2;
+}
+.svc-desc{font-size:.875rem;color:rgba(255,255,255,.5);line-height:1.75;flex:1;margin-bottom:1.25rem}
+.svc-link{
+  font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--gold);opacity:.6;transition:opacity .2s,letter-spacing .2s;
+}
+.svc-card:hover .svc-link{opacity:1;letter-spacing:.14em}
+
+/* ===================== GALLERY ===================== */
+.gallery{background:var(--cream);position:relative}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  grid-template-rows:auto;
+  gap:1rem;
+}
+.g-item{
+  position:relative;overflow:hidden;border-radius:var(--r);cursor:pointer;
+}
+.g-item img,
+.g-item .g-ph{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .45s var(--ease);
+  display:block;
+}
+.g-item:hover .g-ph,
+.g-item:hover img{transform:scale(1.06)}
+.g-item.tall{grid-row:span 2}
+.g-item.wide{grid-column:span 2}
+.g-ph{
+  /* Rich gradient placeholders that look designed */
+  min-height:200px;display:flex;align-items:center;justify-content:center;
+}
+.g-ph-1{
+  background:linear-gradient(145deg,#1a0a2e 0%,#3d1060 40%,#7a2090 100%);
+  min-height:420px;
+}
+.g-ph-2{background:linear-gradient(145deg,#0a1628 0%,#1e3a5f 50%,#3d7abf 100%);min-height:200px}
+.g-ph-3{background:linear-gradient(145deg,#1a1000 0%,#4a3000 50%,#8a6000 100%);min-height:200px}
+.g-ph-4{background:linear-gradient(145deg,#1a0810 0%,#4a1528 50%,#8a2848 100%);min-height:200px}
+.g-ph-5{background:linear-gradient(145deg,#001820 0%,#003840 50%,#006060 100%);min-height:200px;grid-column:span 2}
+.g-ph-6{background:linear-gradient(145deg,#0f0f0f 0%,#2a2a2a 50%,#484848 100%);min-height:200px}
+
+/* Crown watermark inside each tile */
+.g-ph::before{
+  content:'♛';font-size:4rem;color:rgba(255,255,255,.07);
+  font-family:'Cormorant Garamond',serif;pointer-events:none;
+}
+/* Caption overlay */
+.g-caption{
+  position:absolute;inset:0;
+  background:linear-gradient(to top,rgba(0,0,0,.75) 0%,transparent 50%);
+  display:flex;align-items:flex-end;padding:1.1rem;
+  opacity:0;transition:opacity .3s var(--ease);
+}
+.g-item:hover .g-caption{opacity:1}
+.g-cap-text{
+  font-family:'Cormorant Garamond',serif;font-style:italic;
+  font-size:1.05rem;color:#fff;letter-spacing:.03em;
+}
+.gallery-note{
+  text-align:center;margin-top:2rem;
+  font-size:.85rem;color:var(--grey);font-style:italic;
+}
+
+/* ===================== REVIEWS ===================== */
+.reviews{
+  background:var(--black);
+  position:relative;overflow:hidden;
+}
+.reviews::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 80% 60% at 50% 100%,rgba(201,168,76,.05) 0%,transparent 60%);
+}
+.reviews .eyebrow{color:var(--gold)}
+
+/* Summary score card */
+.reviews-score{
+  background:var(--black3);
+  border:1px solid rgba(201,168,76,.2);
+  border-radius:var(--r2);
+  padding:2.25rem 2rem;
+  display:flex;flex-direction:column;align-items:center;gap:.6rem;
+  max-width:300px;margin:0 auto 3.5rem;
+  position:relative;z-index:1;
+}
+.score-big{
+  font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:700;
+  color:var(--gold);line-height:1;
+}
+.score-stars{display:flex;gap:3px}
+.score-star{font-size:1.5rem;color:var(--gold)}
+.score-star.half{opacity:.45}
+.score-star.empty{color:rgba(255,255,255,.15)}
+.score-count{font-size:.78rem;color:rgba(255,255,255,.4);letter-spacing:.04em}
+.score-google{
+  margin-top:.3rem;opacity:.5;height:18px;width:auto;
+  filter:grayscale(1) brightness(1.5);
+}
+
+.reviews-grid{display:grid;grid-template-columns:1fr;gap:1.25rem;position:relative;z-index:1}
+.rv-card{
+  background:var(--black3);border:1px solid rgba(255,255,255,.06);
+  border-radius:var(--r2);padding:1.75rem;
+  transition:border-color .3s var(--ease),transform .3s var(--ease);
+}
+.rv-card:hover{border-color:rgba(201,168,76,.3);transform:translateY(-3px)}
+.rv-head{display:flex;align-items:center;gap:.9rem;margin-bottom:.9rem}
+.rv-av{
+  width:44px;height:44px;border-radius:50%;
+  background:linear-gradient(135deg,var(--gold3),var(--gold));
+  display:flex;align-items:center;justify-content:center;
+  font-size:.78rem;font-weight:700;color:var(--black);flex-shrink:0;
+  letter-spacing:.03em;
+}
+.rv-name{display:block;font-weight:600;font-size:.9rem;color:#fff}
+.rv-date{display:block;font-size:.72rem;color:rgba(255,255,255,.35);margin-top:.1rem}
+.rv-stars{color:var(--gold);font-size:.95rem;letter-spacing:2px;margin-bottom:.7rem}
+.rv-text{font-size:.875rem;color:rgba(255,255,255,.6);line-height:1.75;font-style:italic}
+.reviews-more{text-align:center;margin-top:2.5rem;position:relative;z-index:1}
+.reviews-more .btn-outline{color:rgba(255,255,255,.65);border-color:rgba(255,255,255,.2)}
+.reviews-more .btn-outline:hover{color:var(--gold);border-color:var(--gold)}
+
+/* ===================== CONTACT ===================== */
+.contact{background:var(--pink);position:relative}
+.contact::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,var(--gold3),var(--gold),var(--gold3));
+}
+.contact-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
+
+.contact-blocks{display:flex;flex-direction:column;gap:1.75rem}
+.c-block{display:flex;gap:1rem;align-items:flex-start}
+.c-icon{
+  width:46px;height:46px;background:var(--black);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;
+  color:var(--gold);box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+.c-lbl{
+  font-size:.68rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;
+  color:var(--grey);margin-bottom:.3rem;
+}
+.c-val{font-size:.95rem;color:var(--black);line-height:1.65}
+.c-link{font-size:1.1rem;font-weight:700;color:var(--gold3);transition:color .2s}
+.c-link:hover{color:var(--gold)}
+.open-chip{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--green-bg);color:var(--green);
+  font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:.28rem .75rem;border-radius:30px;margin-top:.5rem;
+}
+.open-chip::before{content:'●';font-size:.45rem}
+
+.contact-btns{display:flex;flex-direction:column;gap:.75rem;padding-top:.5rem}
+.contact-btns .btn{justify-content:center}
+
+.map-wrap{
+  border-radius:var(--r2);overflow:hidden;
+  box-shadow:0 8px 40px rgba(0,0,0,.12);
+  border:3px solid rgba(201,168,76,.2);
+  min-height:300px;
+}
+.map-wrap iframe{display:block;width:100%;height:100%;min-height:340px}
+
+/* ===================== FOOTER ===================== */
+.site-footer{background:var(--black2);color:rgba(255,255,255,.65)}
+.footer-top{
+  padding:4rem 0 2.5rem;
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
+.footer-brand-logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-family:'Cormorant Garamond',serif;font-size:1.25rem;font-weight:700;
+  color:#fff;margin-bottom:.75rem;
+}
+.footer-brand-logo .logo-crown{color:var(--gold);font-size:1.5rem}
+.footer-tagline{font-size:.85rem;color:rgba(255,255,255,.4);font-style:italic;margin-bottom:.5rem}
+.footer-reg{font-size:.7rem;color:rgba(255,255,255,.25);letter-spacing:.04em}
+
+/* Gold divider under brand */
+.footer-divider{
+  width:3rem;height:2px;
+  background:linear-gradient(90deg,var(--gold),transparent);
+  margin:1.25rem 0;
+}
+
+.foot-col-title{
+  font-size:.68rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);margin-bottom:1.1rem;
+}
+.foot-links{display:flex;flex-direction:column;gap:.55rem}
+.foot-links a{font-size:.85rem;color:rgba(255,255,255,.5);transition:color .2s,padding-left .2s}
+.foot-links a:hover{color:var(--gold);padding-left:.4rem}
+
+.foot-address{font-size:.85rem;line-height:1.9;color:rgba(255,255,255,.5);margin-bottom:1rem}
+.foot-address a{color:var(--gold2);font-weight:600;transition:color .2s}
+.foot-address a:hover{color:var(--gold)}
+.foot-hours{font-size:.82rem;color:rgba(255,255,255,.4)}
+.foot-hours strong{color:var(--gold);font-weight:600}
+
+.footer-bottom{
+  padding:1.25rem 0;text-align:center;
+}
+.footer-bottom p{font-size:.72rem;color:rgba(255,255,255,.25);letter-spacing:.03em}
+
+/* ===================== FLOATING WA ===================== */
+.wa-float{
+  position:fixed;bottom:5.5rem;right:1.25rem;z-index:900;
+  width:58px;height:58px;border-radius:50%;
+  background:var(--wa);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  box-shadow:0 4px 20px rgba(37,211,102,.45);
+  transition:transform .25s var(--ease),box-shadow .25s;
+  animation:pulse 3s 2s infinite;
+}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 8px 30px rgba(37,211,102,.55);animation:none}
+.wa-tip{
+  position:absolute;right:68px;
+  background:var(--black);color:#fff;
+  font-size:.74rem;font-weight:600;letter-spacing:.04em;
+  padding:.35rem .8rem;border-radius:4px;white-space:nowrap;
+  opacity:0;pointer-events:none;transition:opacity .2s;
+}
+.wa-tip::after{
+  content:'';position:absolute;right:-6px;top:50%;transform:translateY(-50%);
+  border:6px solid transparent;border-right:none;border-left-color:var(--black);
+}
+.wa-float:hover .wa-tip{opacity:1}
+
+/* ===================== STICKY CALL BAR ===================== */
+.call-bar{
+  position:fixed;bottom:0;left:0;right:0;z-index:850;
+  display:flex;height:56px;
+  box-shadow:0 -4px 20px rgba(0,0,0,.25);
+  transition:opacity .3s var(--ease);
+}
+.call-bar-phone{
+  flex:2;background:var(--gold);color:var(--black);
+  display:flex;align-items:center;justify-content:center;gap:.5rem;
+  font-size:.78rem;font-weight:700;letter-spacing:.07em;text-transform:uppercase;
+  transition:background .2s;
+}
+.call-bar-phone:hover{background:var(--gold2)}
+.call-bar-wa{
+  flex:1;background:var(--wa);color:#fff;
+  display:flex;align-items:center;justify-content:center;gap:.4rem;
+  font-size:.75rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  transition:background .2s;
+}
+.call-bar-wa:hover{background:#1fbe5a}
+
+/* ===================== TABLET 640px ===================== */
+@media(min-width:640px){
+  .hero-btns{flex-direction:row;justify-content:center}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .reviews-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-btns{flex-direction:row}
+  .gallery-grid{grid-template-columns:repeat(3,1fr)}
+  .g-ph-1{grid-row:span 2}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+
+/* ===================== DESKTOP 960px ===================== */
+@media(min-width:960px){
+  /* Hide hamburger, show inline nav */
+  .ham{display:none}
+  .nav-drawer{
+    position:static;height:auto;width:auto;background:none;
+    flex-direction:row;padding:0;transform:none;border:none;
+    align-items:center;gap:.1rem;z-index:auto;
+  }
+  .nav-overlay{display:none!important}
+  .nav-link{
+    font-size:.72rem;border-bottom:none;
+    padding:.4rem .7rem;color:rgba(255,255,255,.7);
+  }
+  .nav-cta-btn{margin-top:0;padding:.5rem 1.2rem;font-size:.72rem;display:inline-block}
+
+  .about-grid{grid-template-columns:1fr 1fr;gap:5rem}
+  .services-grid{grid-template-columns:repeat(3,1fr)}
+  .gallery-grid{
+    grid-template-columns:repeat(4,1fr);
+    grid-auto-rows:220px;
+  }
+  .g-item.tall{grid-row:span 2}
+  .g-item.wide{grid-column:span 2}
+  .g-ph-1{min-height:unset}
+  .g-ph-5{min-height:unset}
+  .reviews-grid{grid-template-columns:repeat(3,1fr)}
+  .contact-grid{grid-template-columns:1fr 1fr;align-items:start}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr}
+  .about-cta-row{flex-direction:row;align-items:center;gap:2rem}
+
+  /* Lift WA button, hide sticky call bar */
+  .wa-float{bottom:2rem;right:2rem}
+  .call-bar{display:none}
+}
+
+@media(min-width:1200px){
+  .section{padding:6rem 0}
+  .gallery-grid{grid-auto-rows:240px}
+}
+</style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════ -->
+<header class="site-header" id="siteHeader">
+  <div class="nav-wrap">
+
+    <a href="#home" class="nav-brand">
+      <span class="nav-crown">♛</span>
+      <div class="nav-name">
+        Queens Hair Paradise
+        <span>Braamfontein · JHB</span>
+      </div>
+    </a>
+
+    <button class="ham" id="hamBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav-drawer" id="navDrawer" aria-label="Main navigation">
+      <a href="#home"     class="nav-link">Home</a>
+      <a href="#about"    class="nav-link">About</a>
+      <a href="#services" class="nav-link">Services</a>
+      <a href="#gallery"  class="nav-link">Gallery</a>
+      <a href="#reviews"  class="nav-link">Reviews</a>
+      <a href="#contact"  class="nav-link">Contact</a>
+      <a href="tel:0100650138" class="nav-cta-btn">📞 Call Now</a>
+    </nav>
+
+  </div>
+</header>
+<div class="nav-overlay" id="navOverlay"></div>
+
+<main>
+
+<!-- ══════════════════════════════════════
+     HERO
+══════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-lines" aria-hidden="true"></div>
+
+  <div class="hero-inner">
+    <div class="hero-tag">
+      <span>Open Now</span>
+      <span style="color:rgba(255,255,255,.4)">·</span>
+      <span>7AM – 10PM Daily</span>
+    </div>
+
+    <h1 class="hero-h1">
+      Your Beauty,
+      <em>Our Passion</em>
+    </h1>
+
+    <p class="hero-sub">
+      Professional hair services in Braamfontein with over 10 years of excellence.
+    </p>
+
+    <div class="hero-btns">
+      <a href="tel:0100650138" class="btn btn-gold">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.36 2.18 2 2 0 012.34 0h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.28-1.28a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Call Now
+      </a>
+      <a href="#contact" class="btn btn-outline">Book Appointment</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-box">
+        <span class="stat-num">10+</span>
+        <span class="stat-lbl">Years Experience</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-box">
+        <span class="stat-num">3.9★</span>
+        <span class="stat-lbl">Google Rating</span>
+      </div>
+      <div class="stat-div"></div>
+      <div class="stat-box">
+        <span class="stat-num">118</span>
+        <span class="stat-lbl">Google Reviews</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <span>Scroll</span>
+    <div class="hero-scroll-line"></div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     TRUST BAR
+══════════════════════════════════════ -->
+<div class="trust">
+  <div class="trust-inner">
+    <div class="trust-item"><span class="trust-dot">✦</span> 10+ Years in Business</div>
+    <div class="trust-item"><span class="trust-dot">✦</span> Trusted Johannesburg Salon</div>
+    <div class="trust-item"><span class="trust-dot">✦</span> Central Braamfontein</div>
+    <div class="trust-item"><span class="trust-dot">✦</span> Open 7 Days a Week</div>
+    <div class="trust-item"><span class="trust-dot">✦</span> Walk-ins Welcome</div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+
+      <!-- Visual -->
+      <div class="about-visual-wrap reveal">
+        <div class="about-accent" aria-hidden="true"></div>
+        <div class="about-accent2" aria-hidden="true"></div>
+        <div class="about-frame">
+          <div class="about-frame-crown" aria-hidden="true">♛</div>
+          <div class="about-frame-label">Queens Hair Paradise Salon</div>
+        </div>
+        <div class="about-badge" aria-hidden="true">
+          <span class="badge-big">10+</span>
+          <span class="badge-small">Years of<br/>Excellence</span>
+        </div>
+      </div>
+
+      <!-- Copy -->
+      <div class="reveal d2">
+        <span class="eyebrow">Our Story</span>
+        <h2 class="section-title">A Decade of Beauty<br/><em>in Johannesburg</em></h2>
+        <p class="about-body">
+          Queens Hair Paradise Salon was born from one conviction: every client deserves to leave feeling like royalty. For over a decade, we have been Braamfontein's most trusted destination for premium hair care — serving Johannesburg's professionals, students, and families with skill, heart, and consistency.
+        </p>
+        <p class="about-body">
+          Registered as <strong>CHARLESJUMMY (PTY) LTD</strong>, our salon brings together experienced stylists who are passionate about their craft. We blend traditional African techniques with modern international trends, delivering results that celebrate who you are.
+        </p>
+
+        <div class="about-highlights">
+          <div class="highlight-chip">
+            <span class="chip-icon">🏆</span>
+            <span class="chip-val">10+</span>
+            <span class="chip-lbl">Years Open</span>
+          </div>
+          <div class="highlight-chip">
+            <span class="chip-icon">⭐</span>
+            <span class="chip-val">3.9/5</span>
+            <span class="chip-lbl">Google Rating</span>
+          </div>
+          <div class="highlight-chip">
+            <span class="chip-icon">💬</span>
+            <span class="chip-val">118</span>
+            <span class="chip-lbl">Reviews</span>
+          </div>
+          <div class="highlight-chip">
+            <span class="chip-icon">📍</span>
+            <span class="chip-val">JHB</span>
+            <span class="chip-lbl">Central Location</span>
+          </div>
+        </div>
+
+        <div class="about-cta-row">
+          <a href="#services" class="btn btn-gold">Explore Services</a>
+          <div class="rating-mini">
+            <div class="rating-mini-stars">★★★★☆</div>
+            <div class="rating-mini-text">3.9 · 118 Google reviews</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     SERVICES
+══════════════════════════════════════ -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">What We Offer</span>
+      <h2 class="section-title light">Our <em>Services</em></h2>
+      <p class="section-lead" style="margin:0 auto">From protective styles to bold transformations — professional care for every hair need.</p>
+    </div>
+
+    <div class="services-grid">
+
+      <!-- 1 -->
+      <article class="svc-card reveal d1">
+        <span class="svc-num" aria-hidden="true">01</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M16 14c2-3 5-4 8-4s6 1 8 4M14 26c0-3 1-5 2-6M34 26c0-3-1-5-2-6M19 38c-3-2-5-4-6-8M29 38c3-2 5-4 6-8M24 20v10M20 24l4-4 4 4"/></svg>
+        </div>
+        <h3 class="svc-name">Hair Braiding</h3>
+        <p class="svc-desc">Box braids, cornrows, Senegalese twists, knotless braids — crafted with precision for long-lasting, protective styles that celebrate your heritage.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+      <!-- 2 -->
+      <article class="svc-card reveal d2">
+        <span class="svc-num" aria-hidden="true">02</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M14 32c0-6 4-10 10-10s10 4 10 10"/><path d="M24 22V14M20 18l4-4 4 4"/><path d="M17 34h14"/></svg>
+        </div>
+        <h3 class="svc-name">Weaves & Wig Install</h3>
+        <p class="svc-desc">Sew-in weaves, lace frontals, full lace wigs and closure installs — blended naturally for a flawless, undetectable finish every time.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+      <!-- 3 -->
+      <article class="svc-card reveal d3">
+        <span class="svc-num" aria-hidden="true">03</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M17 15l4 18M27 15l4 18M15 22h18M15 28h18"/></svg>
+        </div>
+        <h3 class="svc-name">Haircuts — Men & Women</h3>
+        <p class="svc-desc">Precision cuts tailored to your face shape and lifestyle. From sharp fades and taper cuts to elegant trims and bold statement styles.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+      <!-- 4 -->
+      <article class="svc-card reveal d1">
+        <span class="svc-num" aria-hidden="true">04</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M24 14c-5 0-9 5-9 10 0 4 2 7 5 9M24 14c5 0 9 5 9 10 0 4-2 7-5 9"/><circle cx="24" cy="24" r="3"/></svg>
+        </div>
+        <h3 class="svc-name">Hair Treatments</h3>
+        <p class="svc-desc">Deep conditioning, keratin treatments, scalp therapy, and growth treatments to restore moisture, shine, and strength to damaged hair.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+      <!-- 5 -->
+      <article class="svc-card reveal d2">
+        <span class="svc-num" aria-hidden="true">05</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M16 19c2-5 5-7 8-7s6 2 8 7M14 29c2 4 5 8 10 8s8-4 10-8"/><path d="M22 24h4"/></svg>
+        </div>
+        <h3 class="svc-name">Styling & Colouring</h3>
+        <p class="svc-desc">Blow-outs, silk presses, highlights, balayage, and full colour transformations. Modern colour techniques for every skin tone and style vision.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+      <!-- 6 -->
+      <article class="svc-card reveal d3">
+        <span class="svc-num" aria-hidden="true">06</span>
+        <div class="svc-icon-ring">
+          <svg class="svc-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="24" cy="24" r="20"/><path d="M20 16c-3 1-5 4-5 8s2 7 5 8M28 16c3 1 5 4 5 8s-2 7-5 8"/><path d="M20 24h8"/><circle cx="24" cy="24" r="2" fill="currentColor"/></svg>
+        </div>
+        <h3 class="svc-name">Beauty Services</h3>
+        <p class="svc-desc">Eyebrow shaping, threading, makeup and beauty add-ons that complement your hair service for a complete, polished head-to-toe look.</p>
+        <a href="#contact" class="svc-link">Book This Service →</a>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     GALLERY
+══════════════════════════════════════ -->
+<section class="section gallery" id="gallery">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Our Work</span>
+      <h2 class="section-title">The Queens <em>Difference</em></h2>
+      <p class="section-lead">Every style tells a story. A glimpse of the transformations we're proud of.</p>
+    </div>
+
+    <div class="gallery-grid">
+
+      <figure class="g-item tall reveal">
+        <div class="g-ph g-ph-1"></div>
+        <div class="g-caption"><span class="g-cap-text">Knotless Box Braids</span></div>
+      </figure>
+
+      <figure class="g-item reveal d1">
+        <div class="g-ph g-ph-2"></div>
+        <div class="g-caption"><span class="g-cap-text">Lace Frontal Install</span></div>
+      </figure>
+
+      <figure class="g-item reveal d2">
+        <div class="g-ph g-ph-3"></div>
+        <div class="g-caption"><span class="g-cap-text">Silk Press</span></div>
+      </figure>
+
+      <figure class="g-item reveal d1">
+        <div class="g-ph g-ph-4"></div>
+        <div class="g-caption"><span class="g-cap-text">Colour Treatment</span></div>
+      </figure>
+
+      <figure class="g-item reveal d2">
+        <div class="g-ph g-ph-6"></div>
+        <div class="g-caption"><span class="g-cap-text">Men's Fade</span></div>
+      </figure>
+
+      <figure class="g-item wide reveal d1">
+        <div class="g-ph g-ph-5"></div>
+        <div class="g-caption"><span class="g-cap-text">Senegalese Twists</span></div>
+      </figure>
+
+    </div>
+    <p class="gallery-note reveal">📸 Visit us at 42 Biccard Street, Braamfontein to see our work in person</p>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     REVIEWS
+══════════════════════════════════════ -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Client Feedback</span>
+      <h2 class="section-title light">What Johannesburg <em>Says</em></h2>
+    </div>
+
+    <!-- Score card -->
+    <div class="reviews-score reveal">
+      <div class="score-big">3.9</div>
+      <div class="score-stars">
+        <span class="score-star">★</span>
+        <span class="score-star">★</span>
+        <span class="score-star">★</span>
+        <span class="score-star half">★</span>
+        <span class="score-star empty">★</span>
+      </div>
+      <div class="score-count">Based on 118 Google Reviews</div>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png"
+        alt="Google" class="score-google" width="60" loading="lazy"/>
+    </div>
+
+    <!-- Cards -->
+    <div class="reviews-grid">
+
+      <article class="rv-card reveal d1">
+        <div class="rv-head">
+          <div class="rv-av">TM</div>
+          <div><span class="rv-name">Thandi M.</span><span class="rv-date">2 months ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">"The braids I got here lasted 3 months — honestly the best I've ever had in Joburg. The stylists are professional and the salon is clean and welcoming. Will definitely be coming back!"</p>
+      </article>
+
+      <article class="rv-card reveal d2">
+        <div class="rv-head">
+          <div class="rv-av">SN</div>
+          <div><span class="rv-name">Sibongile N.</span><span class="rv-date">1 month ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">"Got my wig installed here and it looks so natural! The stylist took her time to make sure everything was perfect. Great location too — right in the heart of Braamfontein."</p>
+      </article>
+
+      <article class="rv-card reveal d3">
+        <div class="rv-head">
+          <div class="rv-av">KD</div>
+          <div><span class="rv-name">Kamohelo D.</span><span class="rv-date">3 weeks ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">"I've been coming to Queens Hair Paradise for over 4 years. Consistent quality, great staff, and they always make me feel special. This is MY salon — I refer everyone here."</p>
+      </article>
+
+      <article class="rv-card reveal d1">
+        <div class="rv-head">
+          <div class="rv-av">NP</div>
+          <div><span class="rv-name">Nompumelelo P.</span><span class="rv-date">5 weeks ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">"Very good service! My hair treatment left my hair feeling amazing. The products they use are top quality and the price was fair. Staff were friendly and knowledgeable."</p>
+      </article>
+
+      <article class="rv-card reveal d2">
+        <div class="rv-head">
+          <div class="rv-av">LB</div>
+          <div><span class="rv-name">Lerato B.</span><span class="rv-date">2 months ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★★</div>
+        <p class="rv-text">"Walked in without an appointment and they still took care of me beautifully. The salon is open late which is so convenient after work. My go-to spot in Joburg, 100%."</p>
+      </article>
+
+      <article class="rv-card reveal d3">
+        <div class="rv-head">
+          <div class="rv-av">JM</div>
+          <div><span class="rv-name">John M.</span><span class="rv-date">6 weeks ago</span></div>
+        </div>
+        <div class="rv-stars">★★★★☆</div>
+        <p class="rv-text">"Got a fresh fade here and I was impressed! The barber really took time to understand what I wanted. Great experience overall — highly recommend to both men and women."</p>
+      </article>
+
+    </div>
+
+    <div class="reviews-more reveal">
+      <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+        Read All 118 Reviews on Google ↗
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     CONTACT
+══════════════════════════════════════ -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Get in Touch</span>
+      <h2 class="section-title">Visit Us &amp; <em>Book</em></h2>
+      <p class="section-lead">Walk-ins welcome. Bookings preferred. Open every day of the week.</p>
+    </div>
+
+    <div class="contact-grid">
+
+      <!-- Info -->
+      <div class="contact-blocks reveal">
+
+        <div class="c-block">
+          <div class="c-icon">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <p class="c-lbl">Address</p>
+            <p class="c-val">42 Biccard Street<br/>Braamfontein, Johannesburg, 2017</p>
+          </div>
+        </div>
+
+        <div class="c-block">
+          <div class="c-icon">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.36 2.18 2 2 0 012.34 0h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.28-1.28a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div>
+            <p class="c-lbl">Phone</p>
+            <a href="tel:0100650138" class="c-val c-link">010 065 0138</a>
+          </div>
+        </div>
+
+        <div class="c-block">
+          <div class="c-icon">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <p class="c-lbl">Opening Hours</p>
+            <p class="c-val">Monday – Sunday<br/>7:00 AM – 10:00 PM</p>
+            <span class="open-chip">Open Now</span>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a href="tel:0100650138" class="btn btn-gold">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.36 2.18 2 2 0 012.34 0h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.28-1.28a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+            Call 010 065 0138
+          </a>
+          <a href="https://wa.me/27100650138?text=Hi%20Queens%20Hair%20Paradise%2C%20I%27d%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp Us
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Map -->
+      <div class="map-wrap reveal d2">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.0!2d28.0386!3d-26.1927!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950d9ed98db1c5%3A0x1234!2s42%20Biccard%20St%2C%20Braamfontein%2C%20Johannesburg%2C%202017!5e0!3m2!1sen!2sza!4v1700000000000"
+          width="100%" height="400" style="border:0"
+          allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Queens Hair Paradise Salon — 42 Biccard St, Braamfontein">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="container footer-grid">
+
+      <div>
+        <div class="footer-brand-logo">
+          <span class="logo-crown">♛</span>
+          Queens Hair Paradise
+        </div>
+        <p class="footer-tagline">Your Beauty, Our Passion.</p>
+        <p class="footer-reg">Registered: CHARLESJUMMY (PTY) LTD</p>
+        <div class="footer-divider"></div>
+        <p style="font-size:.8rem;color:rgba(255,255,255,.35);line-height:1.7">
+          42 Biccard Street, Braamfontein<br/>
+          Johannesburg, 2017<br/>
+          <a href="tel:0100650138" style="color:var(--gold2);font-weight:600">010 065 0138</a>
+        </p>
+      </div>
+
+      <div>
+        <h4 class="foot-col-title">Services</h4>
+        <ul class="foot-links">
+          <li><a href="#services">Hair Braiding</a></li>
+          <li><a href="#services">Weaves &amp; Wigs</a></li>
+          <li><a href="#services">Haircuts</a></li>
+          <li><a href="#services">Hair Treatments</a></li>
+          <li><a href="#services">Styling &amp; Colouring</a></li>
+          <li><a href="#services">Beauty Services</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="foot-col-title">Hours &amp; Location</h4>
+        <address class="foot-address">
+          <p>42 Biccard Street<br/>Braamfontein<br/>Johannesburg, 2017</p>
+          <p style="margin-top:.75rem"><a href="tel:0100650138">010 065 0138</a></p>
+        </address>
+        <p class="foot-hours" style="margin-top:.75rem">
+          <strong>Mon – Sun:</strong><br/>7:00 AM – 10:00 PM
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <p>
+        &copy; <span id="footYear"></span> Queens Hair Paradise Salon &middot; CHARLESJUMMY (PTY) LTD &middot; All rights reserved.
+      </p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     FLOATING WHATSAPP
+══════════════════════════════════════ -->
+<a href="https://wa.me/27100650138?text=Hi%20Queens%20Hair%20Paradise%2C%20I%27d%20like%20to%20book%20an%20appointment."
+   class="wa-float" target="_blank" rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span class="wa-tip">Chat with us</span>
+</a>
+
+
+<!-- ══════════════════════════════════════
+     STICKY CALL BAR (mobile)
+══════════════════════════════════════ -->
+<div class="call-bar" id="callBar">
+  <a href="tel:0100650138" class="call-bar-phone">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11 19.79 19.79 0 01.36 2.18 2 2 0 012.34 0h3a2 2 0 012 1.72c.13.96.36 1.9.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.28-1.28a2 2 0 012.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Call Now — 010 065 0138
+  </a>
+  <a href="https://wa.me/27100650138?text=Hi%20Queens%20Hair%20Paradise%2C%20I%27d%20like%20to%20book%20an%20appointment."
+     target="_blank" rel="noopener noreferrer" class="call-bar-wa">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    WhatsApp
+  </a>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     JAVASCRIPT
+══════════════════════════════════════ -->
+<script>
+(function(){
+  'use strict';
+
+  /* Year */
+  var y = document.getElementById('footYear');
+  if(y) y.textContent = new Date().getFullYear();
+
+  /* ── Sticky header ── */
+  var hdr = document.getElementById('siteHeader');
+  window.addEventListener('scroll', function(){
+    hdr.classList.toggle('scrolled', window.scrollY > 60);
+  }, {passive:true});
+
+  /* ── Mobile nav ── */
+  var ham     = document.getElementById('hamBtn');
+  var drawer  = document.getElementById('navDrawer');
+  var overlay = document.getElementById('navOverlay');
+
+  function openNav(){
+    ham.classList.add('open');
+    drawer.classList.add('open');
+    overlay.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    ham.setAttribute('aria-expanded','true');
+  }
+  function closeNav(){
+    ham.classList.remove('open');
+    drawer.classList.remove('open');
+    overlay.classList.remove('show');
+    document.body.style.overflow = '';
+    ham.setAttribute('aria-expanded','false');
+  }
+
+  ham.addEventListener('click', function(){
+    drawer.classList.contains('open') ? closeNav() : openNav();
+  });
+  overlay.addEventListener('click', closeNav);
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') closeNav(); });
+  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', closeNav); });
+
+  /* ── Smooth scroll ── */
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id === '#') return;
+      var el = document.querySelector(id);
+      if(!el) return;
+      e.preventDefault();
+      var top = el.getBoundingClientRect().top + window.scrollY - (hdr ? hdr.offsetHeight : 70);
+      window.scrollTo({top: top, behavior: 'smooth'});
+    });
+  });
+
+  /* ── Scroll reveal ── */
+  var revEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){ e.target.classList.add('in'); obs.unobserve(e.target); }
+      });
+    },{threshold:0.1, rootMargin:'0px 0px -30px 0px'});
+    revEls.forEach(function(el){ obs.observe(el); });
+  } else {
+    revEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ── Sticky call bar: hide when hero buttons visible ── */
+  var callBar = document.getElementById('callBar');
+  var heroBtns = document.querySelector('.hero-btns');
+  if(callBar && heroBtns && 'IntersectionObserver' in window){
+    callBar.style.transition = 'opacity .3s';
+    var cObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        callBar.style.opacity = e.isIntersecting ? '0' : '1';
+        callBar.style.pointerEvents = e.isIntersecting ? 'none' : '';
+      });
+    },{threshold:0.5});
+    cObs.observe(heroBtns);
+  }
+
+})();
+</script>
+</body>
+</html>
